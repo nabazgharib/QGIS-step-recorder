@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Instruction templates (English / Arabic).
+"""Instruction templates (English / Arabic / Kurdish Sorani / German).
 
 Pure Python - no Qt/QGIS imports, so it can be unit-tested anywhere.
 
@@ -8,7 +8,7 @@ Markup used inside generated text:
     `value`    a value the user typed or chose
 """
 
-LANGUAGES = {"en": "English", "ar": "العربية", "ckb": "کوردی (سۆرانی)"}
+LANGUAGES = {"en": "English", "ar": "العربية", "ckb": "کوردی (سۆرانی)", "de": "Deutsch"}
 RTL_LANGUAGES = {"ar", "ckb"}
 
 TEMPLATES = {
@@ -249,6 +249,89 @@ TEMPLATES = {
         "untitled": "وانەی بێ ناونیشان",
         "cmd_heading": "فەرمانی پایثۆن",
     },
+    "de": {
+        # menus / buttons
+        "menu_bar": "Wähle in der Menüleiste **{path}** aus",
+        "menu_ctx": "Wähle im Menü **{path}** aus",
+        "menu_check_on": "Aktiviere im Menü **{path}**",
+        "menu_check_off": "Deaktiviere im Menü **{path}**",
+        "toolbar_btn": "Klicke in der Werkzeugleiste **{toolbar}** auf die Schaltfläche **{name}**",
+        "toolbar_btn_nobar": "Klicke auf die Schaltfläche **{name}**",
+        "button": "Klicke auf **{name}**",
+        "dots_btn": "Klicke neben dem Feld **{label}** auf **{name}**",
+        "collapse": "Klappe den Abschnitt **{name}** zu",
+        "expand": "Klappe den Abschnitt **{name}** auf",
+        # fields
+        "check": "Aktiviere das Kontrollkästchen **{label}**",
+        "uncheck": "Deaktiviere das Kontrollkästchen **{label}**",
+        "radio": "Wähle die Option **{label}** aus",
+        "tab": "Öffne den Reiter **{name}**",
+        "combo": "Wähle aus der Liste **{label}** den Eintrag `{value}`",
+        "text": "Gib `{value}` in das Feld **{label}** ein",
+        "text_masked": "Gib dein Passwort in das Feld **{label}** ein",
+        "text_block": "Gib den Text in das Feld **{label}** ein",
+        "set_value": "Setze das Feld **{label}** auf `{value}`",
+        "color": "Wähle für **{label}** die Farbe `{value}` aus",
+        "no_label": "ohne Beschriftung",
+        # item views
+        "item_click": "Klicke auf **{item}**",
+        "item_dbl": "Klicke doppelt auf **{item}**",
+        "item_right": "Klicke mit der rechten Maustaste auf **{item}**",
+        "header_click": "Klicke auf die Spaltenüberschrift **{name}**",
+        # map canvas
+        "where": " bei den Koordinaten {coords}",
+        "map_click": "Klicke{where} auf die Karte",
+        "map_click_n": "Klicke {n}-mal auf die Karte",
+        "map_rclick": "Klicke{where} mit der rechten Maustaste auf die Karte",
+        "map_drag": "Ziehe die Maus mit gedrückter Maustaste über die Karte und lasse die Taste{where} los",
+        "map_drag_pan": "Verschiebe die Karte mit gedrückter Maustaste",
+        "wheel_in": "Drehe das Mausrad über der Karte nach oben, um die Ansicht zu vergrößern",
+        "wheel_out": "Drehe das Mausrad über der Karte nach unten, um die Ansicht zu verkleinern",
+        "tool_prefix": "Verwende das Werkzeug **{tool}** und {action}",
+        # keyboard
+        "shortcut": "Drücke **{keys}**",
+        "shortcut_named": "Drücke **{keys}** ({name})",
+        # context wrappers
+        "ctx_dialog": "{action} im Dialog **{ctx}**",
+        "ctx_panel": "{action} im Bedienfeld **{ctx}**",
+        # observations
+        "dialog_open": "Der Dialog **{title}** öffnet sich",
+        "msgbox": "Ein Fenster zeigt die Meldung „{text}“",
+        "msgbar": "In der Nachrichtenleiste erscheint „{text}“ ({level})",
+        "lvl_Info": "Hinweis",
+        "lvl_Warning": "Warnung",
+        "lvl_Critical": "Fehler",
+        "lvl_Success": "Erfolgsmeldung",
+        "layer_added": "QGIS fügt dem Projekt den Layer **{name}** hinzu",
+        "layers_added": "QGIS fügt dem Projekt {n} Layer hinzu ({names})",
+        "layer_removed": "QGIS entfernt den Layer **{name}** aus dem Projekt",
+        "layers_removed": "QGIS entfernt {n} Layer aus dem Projekt ({names})",
+        "edit_on": "Der Layer **{name}** ist jetzt im Bearbeitungsmodus",
+        "edit_off": "Der Bearbeitungsmodus für den Layer **{name}** ist beendet",
+        "selected": "Ausgewählte Objekte im Layer **{name}**: {n}",
+        "sel_cleared": "Die Auswahl im Layer **{name}** ist aufgehoben",
+        "proc_done": "QGIS hat den Algorithmus **{name}** ausgeführt",
+        "py_run": "Führe den Algorithmus **{name}** in der Python-Konsole aus",
+        "menu_open_bar": "Klicke in der Menüleiste auf **{name}**",
+        "menu_open_sub": "Das Untermenü **{name}** öffnet sich",
+        "toolbar_menu": "Klicke in der Werkzeugleiste **{toolbar}** auf **{name}**, um die Liste zu öffnen",
+        "toolbar_menu_nobar": "Klicke auf **{name}**, um die Liste zu öffnen",
+        "menu_context": "Ein Kontextmenü öffnet sich",
+        "menu_popup": "Ein Menü öffnet sich",
+        "proj_saved": "Das Projekt wurde gespeichert{where}",
+        "proj_new": "QGIS erstellt ein neues Projekt",
+        "proj_read": "QGIS öffnet das Projekt **{name}**",
+        "crs_changed": "Das Koordinatenreferenzsystem des Projekts ist jetzt `{value}`",
+        # misc / export
+        "val_on": "aktiviert",
+        "val_off": "deaktiviert",
+        "val_sel": "ausgewählt",
+        "summary_title": "Verwendete Einstellungen",
+        "steps_heading": "Arbeitsschritte",
+        "generated": "Erstellt mit Step Recorder für QGIS",
+        "untitled": "Anleitung ohne Titel",
+        "cmd_heading": "Python-Befehl",
+    },
 }
 
 
@@ -284,6 +367,10 @@ def wrap_context(lang, ctx, action):
         return action
     kind, title = ctx
     key = "ctx_panel" if kind == "panel" else "ctx_dialog"
+    if lang == "de" and action and not action.startswith(("**", "`")):
+        # German imperatives put the context after the verb, before the object.
+        verb, space, rest = action.partition(" ")
+        return T(lang, key, ctx=title, action=verb) + space + rest
     if lang == "en":
         action = _lower_first(action)
     return T(lang, key, ctx=title, action=action)
@@ -292,6 +379,6 @@ def wrap_context(lang, ctx, action):
 def wrap_tool(lang, tool, action):
     if not tool:
         return action
-    if lang == "en":
+    if lang in ("en", "de"):
         action = _lower_first(action)
     return T(lang, "tool_prefix", tool=tool, action=action)
