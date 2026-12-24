@@ -74,17 +74,18 @@ class TextUtils(unittest.TestCase):
 
 class I18N(unittest.TestCase):
     def test_all_english_keys_exist_in_other_languages(self):
-        for lang in ("ar", "ckb"):
+        for lang in ("ar", "ckb", "de"):
             self.assertEqual(set(i18n.TEMPLATES["en"]) ^ set(i18n.TEMPLATES[lang]), set(), lang)
 
     def test_languages_registered(self):
-        self.assertEqual(set(i18n.LANGUAGES), {"en", "ar", "ckb"})
-        self.assertTrue(i18n.is_rtl("ckb") and i18n.is_rtl("ar") and not i18n.is_rtl("en"))
+        self.assertEqual(set(i18n.LANGUAGES), {"en", "ar", "ckb", "de"})
+        self.assertTrue(i18n.is_rtl("ckb") and i18n.is_rtl("ar"))
+        self.assertFalse(i18n.is_rtl("en") or i18n.is_rtl("de"))
 
     def test_placeholders_match(self):
         import re
         ph = lambda t: set(re.findall(r"\{(\w+)\}", t))  # noqa: E731
-        for lang in ("ar", "ckb"):
+        for lang in ("ar", "ckb", "de"):
             for k, v in i18n.TEMPLATES["en"].items():
                 self.assertEqual(ph(v), ph(i18n.TEMPLATES[lang][k]), (lang, k))
 

@@ -16,7 +16,7 @@ Press record, do your task normally, and the plugin writes numbered, human-reada
 - **Screenshots** for every step with the clicked element highlighted.
 - **Edit before export**: hide steps, drag to reorder, edit text, add notes and extra screenshots.
 - **Export** to Markdown, HTML (single self-contained file), PDF, plain text, or save the session as JSON.
-- **Languages**: English, العربية (Arabic), کوردی سۆرانی (Kurdish Sorani) - with right-to-left output.
+- **Languages**: English, العربية (Arabic), کوردی سۆرانی (Kurdish Sorani), and Deutsch (German) - with right-to-left output for Arabic and Kurdish Sorani.
 - Passwords are never recorded.
 - Works on QGIS 3.22+ (Qt5) and QGIS 4 (Qt6).
 

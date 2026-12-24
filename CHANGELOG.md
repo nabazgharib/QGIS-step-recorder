@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.1.5
+- Added German (Deutsch) as an instruction language.
+
 ## 1.1.4
 - First stable release: promoted from experimental (`experimental=False`). No functional changes since 1.1.3.
 
